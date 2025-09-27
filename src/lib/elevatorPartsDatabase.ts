@@ -25,7 +25,7 @@ export interface ElevatorPartSpec {
 }
 
 export class ElevatorPartsDatabase {
-  private readonly USD_TO_MYR = 4.75;
+  private readonly USD_TO_MYR = 4.22;
   private readonly USD_TO_SGD = 1.35;
 
   private formatPrice(usdPrice: number, currency: 'USD' | 'MYR' | 'SGD'): string {
